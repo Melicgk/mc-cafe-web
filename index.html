@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.C Café | Café de Especialidad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado fijo -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#inicio" class="logo">M.C Café</a>
+
+            <nav class="navbar">
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#productos">Productos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="open-account-btn" aria-label="Mi cuenta" title="Mi cuenta">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-trigger" id="open-cart-btn" aria-label="Abrir carrito" title="Carrito de compras">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero (Pantalla completa con imagen de fondo) -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <span class="hero-subtitle">San Isidro, Santo Domingo Este</span>
+            <h1>El cálido sabor de un buen café en tu día a día</h1>
+            <p>Bienvenidos a M.C Café, un espacio creado para disfrutar de cafés de especialidad, repostería artesanal y un ambiente confortable.</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">Ver Menú</a>
+                <a href="#nosotros" class="btn btn-secondary">Conócenos</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="main-container">
+
+        <!-- Sección Sobre Nosotros -->
+        <section id="nosotros" class="section sobre-nosotros">
+            <div class="section-header reveal">
+                <h2>Sobre Nosotros</h2>
+                <p>Pasión por el detalle en cada taza y cada postre horneado.</p>
+            </div>
+
+            <div class="nosotros-grid">
+                <div class="info-card reveal">
+                    <div class="img-wrapper">
+                        <img src="imagenes/cafe y postre.jpg" alt="Café y postre" class="img-standard">
+                    </div>
+                    <div class="info-text">
+                        <h3>¿Quiénes somos?</h3>
+                        <p>En M.C Café somos apasionados por el buen café y el servicio cálido.</p>
+                        <h3>¿Qué hacemos?</h3>
+                        <p>Preparamos bebidas a base de café de alta calidad, repostería artesanal fresca todos los días y ofrecemos un ambiente cómodo e iluminado para todos nuestros clientes.</p>
+                    </div>
+                </div>
+
+                <div class="info-card reverse reveal">
+                    <div class="img-wrapper">
+                        <img src="imagenes/entregando un cafe.jpg" alt="Entregando un café" class="img-standard">
+                    </div>
+                    <div class="info-text">
+                        <h3>¿Por qué nació el negocio?</h3>
+                        <p>Nació de la idea de brindar un espacio acogedor donde las personas puedan hacer una pausa en su día, socializar o trabajar mientras disfrutan de un café de excelente calidad.</p>
+                        <h3>¿Qué nos diferencia?</h3>
+                        <p>La atención personalizada, la frescura de nuestros productos y un ambiente diseñado para hacerte sentir como en casa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Productos -->
+        <section id="productos" class="section productos">
+            <div class="section-header reveal">
+                <h2>Nuestros Favoritos</h2>
+                <p>Selecciona tus productos y agrégalos a tu pedido.</p>
+            </div>
+
+            <!-- Filtros interactivos -->
+            <div class="filtros reveal">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="cafe">Cafés</button>
+                <button class="filtro-btn" data-filter="reposteria">Repostería</button>
+            </div>
+
+            <div class="grid-productos">
+                <article class="producto-card reveal" data-category="cafe">
+                    <div class="producto-img-box">
+                        <img src="imagenes/unlate.jpeg" alt="Cappuccino Especial">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Cappuccino Especial</h3>
+                        <p>Expreso concentrado con leche vaporizada y una suave capa de espuma.</p>
+                        <div class="producto-footer">
+                            <span class="precio">RD$ 150.00</span>
+                            <button class="btn-add" data-id="1" data-name="Cappuccino Especial" data-price="150" data-img="imagenes/unlate.jpeg">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="producto-card reveal" data-category="reposteria">
+                    <div class="producto-img-box">
+                        <img src="imagenes/croasan.jpg" alt="Croissant Artesanal">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Croissant Artesanal</h3>
+                        <p>Croissant hojaldrado, horneado diariamente, ideal para acompañar tu café.</p>
+                        <div class="producto-footer">
+                            <span class="precio">RD$ 120.00</span>
+                            <button class="btn-add" data-id="2" data-name="Croissant Artesanal" data-price="120" data-img="imagenes/croasan.jpg">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="producto-card reveal" data-category="cafe">
+                    <div class="producto-img-box">
+                        <img src="imagenes/doscafes.jpg" alt="Iced Latte Vanilla">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Iced Latte Vanilla</h3>
+                        <p>Café expreso frío con leche y toque de vainilla sobre abundante hielo.</p>
+                        <div class="producto-footer">
+                            <span class="precio">RD$ 180.00</span>
+                            <button class="btn-add" data-id="3" data-name="Iced Latte Vanilla" data-price="180" data-img="imagenes/doscafes.jpg">
+                                Agregar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="section contacto">
+            <div class="section-header reveal">
+                <h2>Contacto</h2>
+                <div class="status-pill" id="store-status">Verificando horario...</div>
+            </div>
+
+            <div class="contacto-grid reveal">
+                <div class="contacto-card">
+                    <h3>Encuéntranos</h3>
+                    <p><strong>Teléfono:</strong> 809-555-0199</p>
+                    <p><strong>Correo Electrónico:</strong> contacto@mccafe.com</p>
+                    <p><strong>Instagram:</strong> @mccafe_rd</p>
+                    <p><strong>Facebook:</strong> M.C Café RD</p>
+                    <p><strong>Dirección:</strong> Plaza Los Prados local 5, San Isidro, Santo Domingo Este, Rep. Dom.</p>
+                </div>
+
+                <div class="contacto-card">
+                    <h3>Horario de Atención</h3>
+                    <p><strong>Lunes a Sábado:</strong> 7:30 a. m. – 5:30 p. m.</p>
+                    <p><strong>Domingos:</strong> 8:30 a. m. – 1:00 p. m.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 M.C Café. Todos los derechos reservados. | Melissa Castro</p>
+    </footer>
+
+    <!-- Panel lateral del Carrito -->
+    <div class="drawer-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras">
+        <div class="drawer-header">
+            <h3>Tu Pedido</h3>
+            <button class="close-btn" id="close-cart-btn" aria-label="Cerrar carrito">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <strong id="cart-total">RD$ 0.00</strong>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkout-btn">Confirmar Pedido</button>
+        </div>
+    </aside>
+
+    <!-- Modal de Cuenta de Usuario -->
+    <div class="modal-overlay" id="account-modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Mi Cuenta</h3>
+                <button class="close-btn" id="close-account-btn" aria-label="Cerrar ventana">&times;</button>
+            </div>
+            <form id="login-form">
+                <label for="user-email">Correo electrónico</label>
+                <input type="email" id="user-email" placeholder="tu@correo.com" required>
+                <label for="user-pass">Contraseña</label>
+                <input type="password" id="user-pass" placeholder="••••••••" required>
+                <button type="submit" class="btn btn-primary btn-full">Iniciar Sesión</button>
+            </form>
+            <p class="modal-msg" id="login-msg"></p>
+        </div>
+    </div>
+
+    <!-- Notificación Toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Botón volver arriba -->
+    <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
